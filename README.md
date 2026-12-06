@@ -40,3 +40,24 @@ Os PDFs ainda estão pendentes de importação. Consulte os textos nos acervos e
 ## Responsável
 
 Wesley Queiroz Sirino · SP3150704 · SPOTDES · 331 DS · IFSP
+
+## Fontes utilizadas
+
+Acervos previstos para obtenção dos textos originais (os PDFs ainda não foram importados).
+
+| Obra | Acervo | Falecimento | Domínio público no Brasil desde |
+|---|---|---|---|
+| Auto da Barca do Inferno | [Fonte](https://pt.wikisource.org/wiki/Auto_da_Barca_do_Inferno) | 1536 | 01/01/1607 |
+| Os Lusíadas | [Fonte](https://www.gutenberg.org/ebooks/3333) | 1580 | 01/01/1651 |
+| Iracema | [Fonte](https://pt.wikisource.org/wiki/Iracema) | 1877 | 01/01/1948 |
+| Senhora | [Fonte](https://pt.wikisource.org/wiki/Senhora) | 1877 | 01/01/1948 |
+| Dom Casmurro | [Fonte](https://www.gutenberg.org/ebooks/55752) | 1908 | 01/01/1979 |
+| Memórias Póstumas de Brás Cubas | [Fonte](https://www.gutenberg.org/ebooks/54829) | 1908 | 01/01/1979 |
+| Quincas Borba | [Fonte](https://www.gutenberg.org/ebooks/55682) | 1908 | 01/01/1979 |
+| O Ateneu | [Fonte](https://www.gutenberg.org/ebooks/68541) | 1895 | 01/01/1966 |
+| O Primo Basílio | [Fonte](https://pt.wikisource.org/wiki/O_Primo_Basílio) | 1900 | 01/01/1971 |
+| Triste Fim de Policarpo Quaresma | [Fonte](https://www.gutenberg.org/ebooks/67535) | 1922 | 01/01/1993 |
+
+## Direitos autorais e domínio público
+
+Conforme o art. 41 da [Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), o prazo patrimonial é de 70 anos contados de 1º de janeiro do ano seguinte à morte do autor. Todos os autores selecionados faleceram até 1955. A liberdade abrange o texto original, não necessariamente edições modernas, traduções ou elementos editoriais novos. Respeite a autoria.
